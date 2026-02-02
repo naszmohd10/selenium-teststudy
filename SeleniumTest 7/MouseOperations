@@ -1,0 +1,46 @@
+Mouse Operations
+
+ActionChains
+-ActionChains(driver)
+
+1) Mouse Hover
+    -move_to_element(element).perform()
+
+2) Right Click
+    -context_click(element).perform()
+
+3) Double Click
+    -double_click(element).perform()
+
+4) Drag and drop
+    -drag_and_drop(source_element, target_element).perform()
+
+
+5) Slider
+
+    -drag_and_drop_by_offset(element,X,Y)
+
+6) Scrolling page
+    - JavaScript Scroll pattern recommended
+        element = wait.until(EC.visibility_of_element_located(locator))
+
+        driver.execute_script(
+            "arguments[0].scrollIntoView({block:'center'});",
+            element
+        )
+
+        or
+
+        driver.execute_script(
+            "arguments[0].scrollIntoView({block:'center'});",
+            min_amount
+        )
+
+
+    This controls where the element appears on the screen after scrolling.
+
+    Option	Effect
+    block: 'start'	Element at top of screen
+    block: 'center'	Element in middle of screen ✅
+    block: 'end'	Element at bottom
+    block: 'nearest'	Minimal scrolling

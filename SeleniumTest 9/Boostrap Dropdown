@@ -1,0 +1,19 @@
+1. Boostrap Dropdown
+
+2. How to capture the screenshot of a webpage
+    - need to maximize the page
+
+3. How to handle cookies
+    driver.get_cookies()
+    cookie having multiple attribute:
+        [key=value]
+        name="xyz"
+        value=1234
+        expirydate=date
+
+4. Headless mode - test case will execute at backend
+    Advantage
+   - can do multiple tasks parallely
+   - the execution will be very fast
+   Disadvantage
+   - dont know the application flow and function

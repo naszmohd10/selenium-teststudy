@@ -1,0 +1,19 @@
+MySQL
+
+Reference Link: https://youtube.com/playlist?list=PLUDwpEzHYYLt0aRs7gvyEEviMp_CoTO3q
+Download MySQL= https://dev.mysql.com/downloads/mysql/8.0.html
+
+Database Server
+Database Client
+
+SQL
+----
+DDL (Data Definition Language) --> create, alter, drop, truncate
+DML (Data Manipulation Language) --> insert, update, delete
+DRL (Data Retrieval Language) --> select
+TCL (Transection Control Command)--> commit, rollback
+DCL (Data Control Language) --> grant, revoke
+
+install  mysql-connector-python
+
+Database operations --- insert, update, delete, select

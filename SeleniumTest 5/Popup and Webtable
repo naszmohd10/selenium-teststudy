@@ -1,0 +1,26 @@
+1. location popup
+    firefox
+    Preference	                Value	Meaning
+    permissions.default.geo	    1	    Allow
+    permissions.default.geo	    2	    Block (use this)
+    permissions.default.geo	    0	    Ask
+
+2. WebTable
+    -static webtable
+    -dynamic webtable
+
+    Xpath tips
+
+    Symbol	Meaning
+    .	    Current node (element)
+    ..	    Parent node
+    //	    Search anywhere below
+    .//	    Search anywhere inside current node
+
+    Final mental model
+    Situation	                            XPath to use
+    Find element globally	                    //
+    Find element inside another element	       .//
+    Looping rows	                           .//
+    Web tables	                               .//
+    Cards / lists	                           .//

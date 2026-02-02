@@ -1,0 +1,29 @@
+from selenium import webdriver
+from selenium.webdriver import ActionChains
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+import time
+
+driver = webdriver.Chrome()
+driver.maximize_window()
+driver.get("https://stampedesolution.com/")
+
+wait=WebDriverWait(driver,20)
+actions = ActionChains(driver)
+
+product_menu=wait.until(EC.visibility_of_element_located((By.XPATH,"(//a[@href='index.html#'])[7]")))
+actions.move_to_element(product_menu).perform()
+volare_menu=wait.until(EC.visibility_of_element_located((By.XPATH, "(//img)[14]")))
+volare_menu.click()
+time.sleep(3)
+
+#Integrated Collection Component
+icc_section=wait.until(EC.presence_of_element_located((By.XPATH,"//span[normalize-space()='Integrated Collection Components']")))
+driver.execute_script("arguments[0].scrollIntoView({block:'center'});",icc_section)
+# driver.execute_script("arguments[0].scrollIntoView({block:'nearest'});",icc_section)
+# driver.execute_script("arguments[0].scrollIntoView({block:'start'});",icc_section)
+time.sleep(3)
+
+
+driver.quit()

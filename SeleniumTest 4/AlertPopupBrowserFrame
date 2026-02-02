@@ -1,0 +1,48 @@
+1. Alert/Popup
+    - myalert=driver.switch_to.alert --> get the alert window
+
+    myalert.text
+    -accept()
+    -dismiss
+
+    -Authentication popup
+    https://the-internet.herokuapp.com/basic_auth
+
+    -injected username and password to bypass it
+
+    Syntax: https://username:password@test.com
+    Example: https://admin:admin@the-internet.herokuapp.com/basic_auth
+
+2. Frames/Iframes
+    switch_to_frame() #selenium3
+
+    #selenium4
+   -switch_to.frame(name of the frame)
+   -switch_to.frame(id of the frame)
+   -switch_to.frame(webelement)
+   -switch_to.frame(0)
+
+   -tag
+   frame
+   iframe
+   form
+
+   #driver.switch_to.frame("Name of the Frame")
+   ---
+   #driver.switch_to.default_content() #go back to the main page
+
+   inner frame
+
+   Suppose that you have  3 frame
+   main
+   parent (outer)
+   child (inner)
+
+   driver.switch_to.parent_frame -->directly switch to parent frame if you are in the child frame
+
+3. Browser Windows
+   - switch_to.window(Window ID)
+   - What is window id? window id are dynamic(automatically generate by browser), cannot find in html
+        -current_window_handle  --> return windowID of single browser window
+        -window_handles  --> return window ID's of multiple browser windows
+

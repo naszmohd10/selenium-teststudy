@@ -1,0 +1,85 @@
+Selenium Commands
+1. applications get commands
+2. conditional commands
+3. browser commands
+4. navigational commands
+5. wait commands
+
+--applications get commands
+get() -  opening the application URL
+1. title - to capture the title of the current webpage
+2. current_url - to capture url of the web page
+3. page_source - to capture source code of the page
+
+--conditional commands (boolean true or false)
+1. is_displayed() -- check weather the elements is displayed or not
+2. is_enabled()  -- check weather the elements is enable or not
+3. is_selected() --check weather the radio button and checkbox selected or not
+
+--browser commands
+1. close()- close single browser window at a one time (where driver focused)
+2. quit()- quit multiple browser ( kill the driver process itself )
+
+--navigational commands
+1. back()
+2. forward()
+3. refresh()
+
+4. find_element()
+    -return single web element
+5. find_elements()
+    -return multiple web elements
+
+6. text Vs get_attribute('value')
+
+<input id='234' name='xyz'> Email: </input>
+                            Email here is inner text
+text is always use to get inner text
+
+text  ----> returns inner text of the element
+get_attribute  ----> return values of any attribute of webelement
+
+--wait commands
+pip install undetected-chromedriver
+pip install setuptools
+pip install py-distutils
+
+time.sleep(time)---python
+ adv--simple to use
+ dadv-- performance of the script will be poor
+ dadv-- if the element is not available within the time mention, still there is a chance of getting exception.
+1. implicit wait (driver.implicit_wait(10))
+ adv-- Single statement
+ adv-- performance will not be reduced.
+
+ disadv--if the element is not available within the time mention, still there is a chance of getting exception.
+
+2. explicit wait
+- Explicit wait works based on conditions
+
+adv-- more effectively works
+disadv--- multiple places
+disadv--- feel more difficulty
+
+--webdriver support
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
+1. WebDriverWait -->Wait up to X seconds until a condition becomes true
+2. Expected Condition (EC)
+    -->presence_of_element_located(locator)
+    ex: EC.presence_of_element_located((By.ID, "username"))
+    -->presence_of_all_element_located(locator)
+    ex: EC.presence_of_all_elements_located((By.TAG_NAME, "a"))
+    Clickable Conditions
+    -->EC.element_to_be_clickable((By.ID, "submit"))
+    Text + Value Conditions
+    -->EC.text_to_be_present_in_element((By.ID, "status"), "Success")
+    -->EC.text_to_be_present_in_element_value((By.ID, "search"), "Laptop")
+    Frame / Window Conditions
+    -->EC.frame_to_be_available_and_switch_to_it((By.ID, "frame1"))
+    -->EC.number_of_windows_to_be(2)
+    URL Conditions
+    -->EC.url_contains("dashboard")
+    -->EC.url_to_be("https://google.com")
+

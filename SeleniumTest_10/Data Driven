@@ -1,0 +1,20 @@
+Data Driven Testing
+
+-openpyxl module .xlsx (third party module to work sith excel files)
+-install it at python interpreter
+
+1) read data from exel
+2) How to write data into excel
+3) Data driven test case
+
+
+File-->Workbook-->Sheets-->Rows-->Cells
+
+reading
+data=sheet.cell(r,c).value
+
+writing
+sheet.cell(r,c).value="welcome"
+
+Data Driven Testing approach
+

@@ -1,0 +1,10 @@
+| Scenario                  | Best Method                     |
+| ------------------------- | ------------------------------- |
+| Known number of windows   | `EC.number_of_windows_to_be(2)` |
+| Dynamic / unknown windows | `lambda len(window_handles)`    |
+| Interviews                | `EC.number_of_windows_to_be()`  |
+| Real projects             | Explicit wait (never sleep)     |
+
+
+lambda d: len(d.window_handles) > 1 means:
+- “Wait until a new browser tab/window is opened.”

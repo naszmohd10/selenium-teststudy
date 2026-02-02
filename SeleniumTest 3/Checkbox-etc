@@ -1,0 +1,9 @@
+1. Checkbox
+2. Links
+    -internal
+    -external
+    -broken link
+3. Broken Links
+    -need to install requests package through File/settings/project/python interpreter
+
+4. Dropdown

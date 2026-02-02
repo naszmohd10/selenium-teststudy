@@ -1,0 +1,38 @@
+
+1.Keyboard action
+    Ctrl+A
+    Ctrl+C
+    Tab
+    Ctrl+V
+
+2. How to download file
+    -import os mainly for
+        -download folders
+        -file uploads
+        -file existence validation
+
+    -os.getcwd()
+        -the folder where your Python script is currently running from
+
+    -os.path is a sub-module inside os
+        It is used to:
+            -safely create file paths
+            -check file existence
+            -work across different OS path formats
+
+    -os.path.join(base, folder)
+        -os.path.join(os.getcwd(), "downloads")
+            - download is folder name you want to create or use
+            - Joins them using the correct path separator
+
+    preferences = {
+        "download.default_directory": download_dir, #Save all downloaded files into this exact folde
+        "download.prompt_for_download": False, #Prevents this popup:“Do you want to save this file?”
+        "safebrowsing.enabled": True #Allows Chrome security to approve downloads automatically
+                                       Without this: Chrome may block files
+                                                     .crdownload never completes
+                                                     Selenium thinks it clicked correctly (but file never finishes)
+    }
+
+
+3. How to upload files
